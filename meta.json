@@ -1,0 +1,114 @@
+{
+ "scope": "flow",
+ "app": "Virtuagym: Fitness & Workouts",
+ "app_store_id": "808207399",
+ "flows": [
+  {
+   "channel": "App Store · screenshot 3",
+   "promise": "Personalized workout plans",
+   "headline": "Personalized workout plans.",
+   "paywall_opens_on": "the plan, week by week",
+   "note": "one question, the goal; their first week in the calendar before any price"
+  },
+  {
+   "channel": "App Store · screenshot 2",
+   "promise": "5.000+ exercise videos & instructions",
+   "headline": "Every move, shown in 3D.",
+   "paywall_opens_on": "the Basic vs PRO table, Full Workout Player on top",
+   "note": "14 air squats with the 3D trainer, free"
+  },
+  {
+   "channel": "App Store · screenshot 4",
+   "promise": "Keep track of your progress",
+   "headline": "Keep track of your progress.",
+   "paywall_opens_on": "★ 4.8 and a four-year user’s review",
+   "note": "a first weigh-in on Progress before any price"
+  }
+ ],
+ "ads": "none found for this app: every Virtuagym ad in the Meta Ad Library sells the business software and links to virtuagym.com; no Apple Ads seen in the US in the last 30 days",
+ "today": {
+  "text": "your PRO page on virtuagym.com offers PRO “for as little as €49,- a year”; the app’s own first launch and paywall were not seen",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "yearly": "$49.99",
+  "monthly": "$11.99",
+  "three_months": "$22.99",
+  "trial": "none published",
+  "eur": {
+   "yearly": "€ 59,99",
+   "monthly": "€ 12,99",
+   "three_months": "€ 24,99",
+   "storefront": "Netherlands"
+  },
+  "also_listed": {
+   "us": {
+    "yearly": "$33.99",
+    "four_weeks": "$6.99"
+   },
+   "nl": {
+    "yearly": "€ 39,99",
+    "four_weeks": "€ 7,99"
+   }
+  },
+  "web": "virtuagym.com/pro: “as little as €49,- a year”",
+  "source": "App Store In-App Purchases lists, US and NL (same in DE, ES, BE), read 9 December 2026; virtuagym.com/en/pro and /nl/pro, 9 December 2026"
+ },
+ "asks": [
+  "What is your goal?",
+  "Where will you train?",
+  "What do you want to see change first?"
+ ],
+ "paywall": {
+  "headline": "Keep losing weight with a plan that adjusts",
+  "uses_answers": true
+ },
+ "rebuild": "each App Store promise opens its own first launch: one question, something done before any price, and a paywall that continues it",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the promise they installed for",
+   "screen": "Arrive",
+   "outcome": "CR +3–8%"
+  },
+  {
+   "n": 2,
+   "title": "One question that changes what they see",
+   "screen": "One question",
+   "outcome": "CR +10–15%"
+  },
+  {
+   "n": 3,
+   "title": "Something done before any price",
+   "screen": "First win",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 4,
+   "title": "Make the yearly saving impossible to miss",
+   "screen": "Paywall",
+   "outcome": "ARPU +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "Catch the people who close the paywall",
+   "screen": "If they close",
+   "outcome": "CR +5–10%"
+  }
+ ],
+ "outcome": {
+  "purchases": "+10–20%",
+  "arpu": "+5–10%"
+ },
+ "languages": [
+  "EN",
+  "NL",
+  "ES"
+ ],
+ "url": "https://eddieatadapty.github.io/virtuagym-flow-rebuild/",
+ "wrapped": "https://eddieatadapty.github.io/virtuagym-flow-rebuild/wrapped.html",
+ "wrapped_languages": [
+  "EN",
+  "NL"
+ ]
+}
